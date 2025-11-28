@@ -1,0 +1,5 @@
+ccxt
+lightgbm
+pandas
+numpy
+backtesting
