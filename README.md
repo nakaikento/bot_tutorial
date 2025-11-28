@@ -3,7 +3,7 @@
 ## git clone
 
 ```bash
-git clone TODO
+git clone https://github.com/nakaikento/bot_tutorial.git
 ```
 
 ## Jupyterの起動
